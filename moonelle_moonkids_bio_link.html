@@ -1,0 +1,1135 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <title>Moonelle &amp; Moonkids — Rəsmi Bio-Link</title>
+  <meta name="description" content="Moonelle Lüks Çanta Kolleksiyası & Moonkids Körpə və Ana Tekstili — Rəsmi bio-link səhifəsi." />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            display: ['"Cinzel"', '"Cormorant Garamond"', 'serif'],
+            serif: ['"Cormorant Garamond"', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+          },
+          colors: {
+            midnight: {
+              950: '#040712',
+              900: '#070D1F',
+              800: '#0F1D3F',
+            },
+            milk: {
+              50: '#FDFBF7',
+              100: '#FAF4E8',
+              200: '#F1E4CF',
+            },
+            gold: {
+              light: '#FCE89C',
+              DEFAULT: '#D4AF37',
+              dark: '#9A6E0E',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    :root {
+      --gold-text: linear-gradient(135deg, #FFF3BD 0%, #DFB842 48%, #A47614 100%);
+      --wand-cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='34' height='34' viewBox='0 0 34 34'%3E%3Cdefs%3E%3ClinearGradient id='wandGrad' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0%25' stop-color='%23FFF5C2'/%3E%3Cstop offset='52%25' stop-color='%23D4AF37'/%3E%3Cstop offset='100%25' stop-color='%238A5F07'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M6.5 3.5 L8.1 7.4 L12 9 L8.1 10.6 L6.5 14.5 L4.9 10.6 L1 9 L4.9 7.4 Z' fill='%23FFF5C2' stroke='%238A5F07' stroke-width='0.5'/%3E%3Ccircle cx='12.5' cy='4' r='1.35' fill='%23FCE89C'/%3E%3Ccircle cx='3' cy='15.5' r='1.15' fill='%23D4AF37'/%3E%3Crect x='9.2' y='11.2' width='23' height='3.6' rx='1.8' transform='rotate(45 9.2 11.2)' fill='url(%23wandGrad)' stroke='%23332203' stroke-width='0.65'/%3E%3Crect x='9.5' y='11.5' width='5.2' height='3' rx='1.2' transform='rotate(45 9.5 11.5)' fill='%23FFFBE0'/%3E%3C/svg%3E") 6 6, auto;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      min-height: 100dvh;
+      overflow-x: hidden;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+
+    @media (hover: hover) and (pointer: fine) {
+      html, body, a, button {
+        cursor: var(--wand-cursor);
+      }
+    }
+
+    /* Split-Screen Dual Brand Backdrop:
+       Sol/Üst: Moonelle (Açıq Südlü Krem) | Sağ/Alt: Moonkids (Tünd Gecə Mavisi) */
+    .split-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 0;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    @media (max-width: 767px) {
+      .split-backdrop {
+        grid-template-columns: 1fr;
+        grid-template-rows: 1fr 1fr;
+      }
+    }
+
+    .side-moonelle {
+      background:
+        radial-gradient(circle at 22% 18%, rgba(212, 175, 55, 0.22) 0%, transparent 50%),
+        radial-gradient(circle at 80% 82%, rgba(226, 204, 170, 0.72) 0%, transparent 60%),
+        linear-gradient(155deg, #FDFBF7 0%, #FAF4E8 52%, #F1E4CF 100%);
+    }
+
+    .side-moonkids {
+      background:
+        radial-gradient(circle at 78% 18%, rgba(212, 175, 55, 0.16) 0%, transparent 48%),
+        radial-gradient(circle at 22% 80%, rgba(30, 64, 175, 0.24) 0%, transparent 56%),
+        linear-gradient(155deg, #040712 0%, #070D1F 52%, #0F1D3F 100%);
+    }
+
+    /* Subtle Textile / Silk Micro-Texture */
+    .micro-texture {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      opacity: 0.045;
+      background-image: repeating-linear-gradient(
+        45deg,
+        rgba(212, 175, 55, 0.22) 0px,
+        rgba(212, 175, 55, 0.22) 1px,
+        transparent 1px,
+        transparent 14px
+      );
+    }
+
+    /* Golden Central Divider Accent */
+    .gold-divider {
+      position: fixed;
+      z-index: 2;
+      pointer-events: none;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 1.5px;
+      background: linear-gradient(
+        to bottom,
+        transparent 0%,
+        rgba(212, 175, 55, 0.35) 16%,
+        rgba(252, 232, 156, 0.95) 50%,
+        rgba(212, 175, 55, 0.35) 84%,
+        transparent 100%
+      );
+      box-shadow: 0 0 18px rgba(212, 175, 55, 0.55);
+    }
+
+    @media (max-width: 767px) {
+      .gold-divider {
+        top: 50%;
+        bottom: auto;
+        left: 0;
+        right: 0;
+        width: 100%;
+        height: 1.5px;
+        background: linear-gradient(
+          to right,
+          transparent 0%,
+          rgba(212, 175, 55, 0.35) 14%,
+          rgba(252, 232, 156, 0.95) 50%,
+          rgba(212, 175, 55, 0.35) 86%,
+          transparent 100%
+        );
+      }
+    }
+
+    /* Summer Sunbeam Streaming Overlay */
+    #summer-sunbeams {
+      position: fixed;
+      inset: 0;
+      z-index: 3;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.9s ease;
+      background:
+        linear-gradient(125deg,
+          rgba(255, 243, 186, 0.26) 0%,
+          rgba(255, 243, 186, 0.04) 18%,
+          rgba(252, 224, 120, 0.22) 34%,
+          rgba(252, 224, 120, 0.03) 50%,
+          rgba(255, 245, 198, 0.18) 66%,
+          transparent 85%
+        ),
+        radial-gradient(circle at 18% 8%, rgba(255, 244, 190, 0.42) 0%, rgba(212, 175, 55, 0.12) 35%, transparent 65%);
+    }
+
+    /* Rain Mist Overlay */
+    #rain-mist {
+      position: fixed;
+      inset: 0;
+      z-index: 3;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.9s ease;
+      background: linear-gradient(180deg, rgba(15, 23, 42, 0.20) 0%, rgba(15, 23, 42, 0.07) 100%);
+      box-shadow: inset 0 0 70px rgba(186, 214, 245, 0.14);
+    }
+
+    /* Fullscreen Particle Canvas */
+    #atmosphere-canvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 20;
+      pointer-events: none;
+    }
+
+    /* Gold Typography */
+    .gold-title {
+      background: var(--gold-text);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    /* 3D Depth Cards with Pointer Sheen */
+    .depth-card {
+      position: relative;
+      overflow: hidden;
+      transform-style: preserve-3d;
+      will-change: transform;
+      transition: transform 0.22s ease-out, box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+
+    .depth-card::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      background: radial-gradient(
+        420px circle at var(--sheen-x, 50%) var(--sheen-y, 50%),
+        rgba(252, 232, 156, 0.22),
+        transparent 62%
+      );
+    }
+
+    .depth-card:hover::after {
+      opacity: 1;
+    }
+
+    .card-dark {
+      background: linear-gradient(155deg, rgba(8, 14, 34, 0.84) 0%, rgba(15, 28, 62, 0.74) 100%);
+      border: 1px solid rgba(212, 175, 55, 0.45);
+      box-shadow:
+        0 24px 52px -14px rgba(2, 6, 23, 0.78),
+        inset 0 1px 0 rgba(252, 232, 156, 0.26);
+    }
+
+    .card-dark:hover {
+      border-color: rgba(252, 232, 156, 0.78);
+      box-shadow:
+        0 30px 60px -14px rgba(2, 6, 23, 0.88),
+        0 0 24px rgba(212, 175, 55, 0.18),
+        inset 0 1px 0 rgba(252, 232, 156, 0.42);
+    }
+
+    .card-light {
+      background: linear-gradient(155deg, rgba(253, 251, 247, 0.90) 0%, rgba(247, 238, 224, 0.82) 100%);
+      border: 1px solid rgba(212, 175, 55, 0.48);
+      box-shadow:
+        0 24px 52px -14px rgba(154, 110, 14, 0.16),
+        inset 0 1px 0 rgba(255, 255, 255, 0.92);
+    }
+
+    .card-light:hover {
+      border-color: rgba(212, 175, 55, 0.85);
+      box-shadow:
+        0 30px 60px -14px rgba(154, 110, 14, 0.24),
+        0 0 24px rgba(212, 175, 55, 0.2),
+        inset 0 1px 0 rgba(255, 255, 255, 1);
+    }
+
+    /* 3D Gold Action Button */
+    .btn-3d-gold {
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(135deg, #FCE89C 0%, #D4AF37 50%, #9E7110 100%);
+      color: #060B19;
+      box-shadow:
+        0 12px 28px -6px rgba(212, 175, 55, 0.55),
+        0 3px 0 #7A5508,
+        inset 0 1.5px 1px rgba(255, 255, 255, 0.8);
+      transition: transform 0.18s ease, box-shadow 0.22s ease;
+    }
+
+    .btn-3d-gold:hover {
+      transform: translateY(-2px);
+      box-shadow:
+        0 16px 34px -6px rgba(212, 175, 55, 0.72),
+        0 4px 0 #7A5508,
+        inset 0 1.5px 1px rgba(255, 255, 255, 0.92);
+    }
+
+    .btn-3d-gold:active {
+      transform: translateY(1px);
+      box-shadow:
+        0 7px 16px -4px rgba(212, 175, 55, 0.5),
+        0 1px 0 #7A5508,
+        inset 0 1px 1px rgba(255, 255, 255, 0.7);
+    }
+
+    @keyframes gentleFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-4px); }
+    }
+
+    .emblem-float {
+      animation: gentleFloat 5s ease-in-out infinite;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-amber-400/30">
+
+  <!-- Split Backdrop & Atmospheric Layers -->
+  <div class="split-backdrop" aria-hidden="true">
+    <div class="side-moonelle"></div>
+    <div class="side-moonkids"></div>
+  </div>
+  <div class="micro-texture" aria-hidden="true"></div>
+  <div class="gold-divider" aria-hidden="true"></div>
+  <div id="summer-sunbeams" aria-hidden="true"></div>
+  <div id="rain-mist" aria-hidden="true"></div>
+
+  <!-- High-FPS Particle Canvas -->
+  <canvas id="atmosphere-canvas" aria-hidden="true"></canvas>
+
+  <!-- Main Bio-Link Shell -->
+  <main class="relative z-10 min-h-screen min-h-[100dvh] flex flex-col justify-between px-3.5 py-4 sm:px-6 sm:py-5 md:px-10 max-w-6xl mx-auto" style="padding-top: max(1rem, env(safe-area-inset-top)); padding-bottom: max(1rem, env(safe-area-inset-bottom));">
+
+    <!-- Compact Top Bar: Live Baku Weather & Atmosphere Switcher -->
+    <header class="w-full flex flex-col sm:flex-row items-center justify-between gap-2.5 mb-2">
+      <div class="flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-950/85 text-amber-100 border border-amber-400/45 shadow-md text-xs font-medium">
+        <span class="w-2 h-2 rounded-full bg-amber-400"></span>
+        <span id="weather-icon" class="text-sm">🌤️</span>
+        <span id="weather-text">Bakı Canlı • Yüklənir...</span>
+      </div>
+
+      <div class="flex items-center gap-1 p-1 rounded-full bg-slate-950/85 border border-amber-400/35 shadow-md overflow-x-auto max-w-full no-scrollbar" role="group" aria-label="Fəsil və hava rejimi">
+        <button data-mode="auto" class="mode-btn px-3 py-1 rounded-full text-[11px] font-semibold transition-colors bg-gradient-to-r from-amber-200 via-amber-400 to-amber-500 text-slate-950 whitespace-nowrap">
+          Bakı Canlı
+        </button>
+        <button data-mode="spring" class="mode-btn px-3 py-1 rounded-full text-[11px] font-medium text-amber-100/85 hover:text-white transition-colors whitespace-nowrap">
+          Yaz
+        </button>
+        <button data-mode="summer" class="mode-btn px-3 py-1 rounded-full text-[11px] font-medium text-amber-100/85 hover:text-white transition-colors whitespace-nowrap">
+          Yay
+        </button>
+        <button data-mode="autumn" class="mode-btn px-3 py-1 rounded-full text-[11px] font-medium text-amber-100/85 hover:text-white transition-colors whitespace-nowrap">
+          Payız
+        </button>
+        <button data-mode="winter" class="mode-btn px-3 py-1 rounded-full text-[11px] font-medium text-amber-100/85 hover:text-white transition-colors whitespace-nowrap">
+          Qış
+        </button>
+        <button data-mode="rain" class="mode-btn px-3 py-1 rounded-full text-[11px] font-medium text-amber-100/85 hover:text-white transition-colors whitespace-nowrap">
+          Yağış
+        </button>
+      </div>
+    </header>
+
+    <!-- Central Ay və Günəş Emblem + Aygün Əliyeva + Zərif toxunuşlar -->
+    <section class="flex flex-col items-center text-center my-2">
+      <div class="emblem-float flex items-center justify-center w-20 h-20 sm:w-24 sm:h-24 rounded-full bg-slate-950 border-2 border-amber-400/85 shadow-[0_0_32px_rgba(212,175,55,0.45)]">
+        <svg viewBox="0 0 100 100" class="w-14 h-14 sm:w-16 sm:h-16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Ay və Günəş İşarəsi">
+          <defs>
+            <linearGradient id="sunMoonGold" x1="12%" y1="12%" x2="88%" y2="88%">
+              <stop offset="0%" stop-color="#FFF5C4" />
+              <stop offset="50%" stop-color="#D4AF37" />
+              <stop offset="100%" stop-color="#9A6E0E" />
+            </linearGradient>
+          </defs>
+          <!-- Xarici zərif həlqə -->
+          <circle cx="50" cy="50" r="44" stroke="url(#sunMoonGold)" stroke-width="1.1" stroke-dasharray="2.5 3" opacity="0.75" />
+
+          <!-- Günəş şüaları -->
+          <g stroke="url(#sunMoonGold)" stroke-width="2" stroke-linecap="round" opacity="0.9">
+            <line x1="34" y1="16" x2="34" y2="22" />
+            <line x1="18" y1="32" x2="24" y2="32" />
+            <line x1="22.5" y1="20.5" x2="27" y2="25" />
+            <line x1="45.5" y1="20.5" x2="41" y2="25" />
+            <line x1="22.5" y1="43.5" x2="27" y2="39" />
+          </g>
+          <!-- Günəş dairəsi -->
+          <circle cx="34" cy="32" r="7.5" fill="url(#sunMoonGold)" />
+
+          <!-- Aypara -->
+          <path d="M61 24C46.64 24 35 35.64 35 50C35 64.36 46.64 76 61 76C67.4 76 73.26 73.69 77.78 69.86C67.5 69.24 59.35 60.71 59.35 50.25C59.35 39.42 68.02 30.6 78.79 30.36C74.2 26.39 67.89 24 61 24Z" fill="url(#sunMoonGold)" />
+
+          <!-- Kiçik ulduz -->
+          <path d="M74 44L75.4 48.6L80 50L75.4 51.4L74 56L72.6 51.4L68 50L72.6 48.6L74 44Z" fill="#FFF4BE" />
+        </svg>
+      </div>
+
+      <h2 class="mt-2.5 font-serif text-lg sm:text-2xl font-bold tracking-wide px-3.5 py-0.5 rounded-full bg-slate-950/85 text-amber-100 border border-amber-400/40 shadow">
+        Aygün Əliyeva
+      </h2>
+
+      <p class="mt-1.5 text-xs sm:text-sm font-medium tracking-wider px-3 py-0.5 rounded-full bg-slate-950/75 text-amber-300/95 border border-amber-400/25">
+        Zərif toxunuşlar
+      </p>
+    </section>
+
+    <!-- Side-by-Side / Split-Screen Dual Brand Showcase -->
+    <section class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-7 my-3 items-stretch">
+
+      <!-- Left / Top: Moonelle (Açıq Südlü Krem) -->
+      <article class="depth-card card-light rounded-3xl p-5 sm:p-8 flex flex-col justify-between text-left">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="px-3 py-1 rounded-full text-[11px] font-semibold tracking-wider uppercase bg-amber-500/15 text-amber-900 border border-amber-500/40">
+              Fərdi Kolleksiya
+            </span>
+            <span class="text-xs text-stone-500 font-medium">Rəsmi Səhifə</span>
+          </div>
+
+          <h1 class="font-display text-3xl sm:text-5xl font-bold tracking-wide text-black">
+            Moonelle
+          </h1>
+          <p class="mt-2 text-sm sm:text-base font-semibold text-amber-950">
+            Lüks Çanta Kolleksiyası
+          </p>
+          <p class="mt-3 text-xs sm:text-sm text-stone-700 leading-relaxed">
+            Zərif formalar, seçilmiş materiallar və gündəlik obrazınıza dəyər qatan eksklüziv əl və kosmetik çantalar.
+          </p>
+        </div>
+
+        <div class="mt-6 sm:mt-7 pt-5 border-t border-amber-500/25">
+          <a href="https://www.instagram.com/moonelle_handbags/" target="_blank" rel="noopener noreferrer"
+             class="group w-full flex items-center justify-between px-4 sm:px-5 py-3.5 rounded-2xl bg-amber-500/15 hover:bg-amber-500/25 border border-amber-500/50 text-stone-900 font-semibold text-sm transition-colors">
+            <span class="flex items-center gap-3">
+              <span class="flex items-center justify-center w-9 h-9 rounded-xl bg-amber-500/20 text-amber-900 shrink-0">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                </svg>
+              </span>
+              <span class="flex flex-col text-left">
+                <span>Moonelle Instagram</span>
+                <span class="text-xs font-normal text-amber-900/85">@moonelle_handbags</span>
+              </span>
+            </span>
+            <svg class="w-5 h-5 text-amber-900 group-hover:translate-x-1 transition-transform shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </article>
+
+      <!-- Right / Bottom: Moonkids (Tünd Gecə Mavisi) -->
+      <article class="depth-card card-dark rounded-3xl p-5 sm:p-8 flex flex-col justify-between text-left">
+        <div>
+          <div class="flex items-center justify-between gap-2 mb-3">
+            <span class="px-3 py-1 rounded-full text-[11px] font-semibold tracking-wider uppercase bg-amber-400/15 text-amber-200 border border-amber-400/35">
+              Zərif Toxunuş
+            </span>
+            <span class="text-xs text-slate-400 font-medium">Rəsmi Səhifə</span>
+          </div>
+
+          <h2 class="font-display text-3xl sm:text-5xl font-bold tracking-wide">
+            <span class="text-black" style="-webkit-text-stroke: 0.6px rgba(252, 232, 156, 0.65); text-shadow: 0 0 12px rgba(212, 175, 55, 0.25);">Moon</span><span class="gold-title">kids</span>
+          </h2>
+          <p class="mt-2 text-sm sm:text-base font-semibold text-amber-100">
+            Körpə və Ana Tekstili
+          </p>
+          <p class="mt-3 text-xs sm:text-sm text-slate-300 leading-relaxed">
+            Körpələr və analar üçün yumşaq, nəfəs alan və təbii tekstil dəstləri, xəstəxana çıxışı və hədiyyəlik seçimlər.
+          </p>
+        </div>
+
+        <div class="mt-6 sm:mt-7 pt-5 border-t border-amber-400/25">
+          <a href="https://www.instagram.com/moonkidsaz/" target="_blank" rel="noopener noreferrer"
+             class="group w-full flex items-center justify-between px-4 sm:px-5 py-3.5 rounded-2xl bg-amber-400/15 hover:bg-amber-400/25 border border-amber-400/55 text-amber-100 font-semibold text-sm transition-colors">
+            <span class="flex items-center gap-3">
+              <span class="flex items-center justify-center w-9 h-9 rounded-xl bg-amber-400/20 text-amber-300 shrink-0">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5"></rect>
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"></line>
+                </svg>
+              </span>
+              <span class="flex flex-col text-left">
+                <span>Moonkids Instagram</span>
+                <span class="text-xs font-normal text-amber-300/85">@moonkidsaz</span>
+              </span>
+            </span>
+            <svg class="w-5 h-5 text-amber-300 group-hover:translate-x-1 transition-transform shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
+            </svg>
+          </a>
+        </div>
+      </article>
+
+    </section>
+
+    <!-- Single Shared WhatsApp Contact Button -->
+    <footer class="w-full max-w-lg mx-auto mt-2 mb-1">
+      <div class="p-2 rounded-3xl bg-slate-950/85 border border-amber-400/45 shadow-xl">
+        <a href="https://wa.me/994775968283" target="_blank" rel="noopener noreferrer"
+           class="btn-3d-gold w-full py-3.5 sm:py-4 px-6 rounded-2xl flex items-center justify-center gap-3 font-bold text-sm sm:text-base tracking-wide">
+          <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+          </svg>
+          <span>WhatsApp Əlaqə</span>
+        </a>
+      </div>
+      <p class="text-center text-[11px] text-slate-400 mt-2">
+        © <span id="year"></span> Moonelle &amp; Moonkids
+      </p>
+    </footer>
+  </main>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Subtle 3D Pointer Tilt & Sheen on Cards
+    document.querySelectorAll('.depth-card').forEach((card) => {
+      card.addEventListener('pointermove', (e) => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        card.style.setProperty('--sheen-x', `${x}px`);
+        card.style.setProperty('--sheen-y', `${y}px`);
+
+        const rx = ((y - rect.height * 0.5) / (rect.height * 0.5)) * -3.5;
+        const ry = ((x - rect.width * 0.5) / (rect.width * 0.5)) * 3.5;
+        card.style.transform = `perspective(900px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg)`;
+      });
+
+      card.addEventListener('pointerleave', () => {
+        card.style.transform = 'perspective(900px) rotateX(0deg) rotateY(0deg)';
+      });
+    });
+
+    const canvas = document.getElementById('atmosphere-canvas');
+    const ctx = canvas.getContext('2d', { alpha: true });
+    const summerSunbeams = document.getElementById('summer-sunbeams');
+    const rainMist = document.getElementById('rain-mist');
+
+    let viewW = 0;
+    let viewH = 0;
+    let dpr = 1;
+    let wasMobile = window.innerWidth < 768;
+
+    function resizeCanvas() {
+      dpr = Math.min(window.devicePixelRatio || 1, 2);
+      viewW = window.innerWidth;
+      viewH = window.innerHeight;
+      canvas.width = Math.floor(viewW * dpr);
+      canvas.height = Math.floor(viewH * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+      const isMobileNow = viewW < 768;
+      if (isMobileNow !== wasMobile) {
+        wasMobile = isMobileNow;
+        createItemsForMode(currentMode);
+      }
+    }
+
+    resizeCanvas();
+    window.addEventListener('resize', resizeCanvas, { passive: true });
+
+    function makeOffscreen(size, drawFn) {
+      const c = document.createElement('canvas');
+      c.width = size;
+      c.height = size;
+      const g = c.getContext('2d');
+      drawFn(g, size);
+      return c;
+    }
+
+    const snowflakeSprite = makeOffscreen(64, (g, s) => {
+      g.translate(s / 2, s / 2);
+      g.strokeStyle = 'rgba(255, 255, 255, 0.92)';
+      g.lineWidth = 1.8;
+      g.lineCap = 'round';
+      const r = s * 0.38;
+
+      for (let i = 0; i < 6; i++) {
+        g.rotate(Math.PI / 3);
+        g.beginPath();
+        g.moveTo(0, 0);
+        g.lineTo(0, -r);
+        g.moveTo(0, -r * 0.66);
+        g.lineTo(-r * 0.28, -r * 0.88);
+        g.moveTo(0, -r * 0.66);
+        g.lineTo(r * 0.28, -r * 0.88);
+        g.moveTo(0, -r * 0.36);
+        g.lineTo(-r * 0.2, -r * 0.54);
+        g.moveTo(0, -r * 0.36);
+        g.lineTo(r * 0.2, -r * 0.54);
+        g.stroke();
+      }
+      g.fillStyle = 'rgba(255, 255, 255, 0.95)';
+      g.beginPath();
+      g.arc(0, 0, 2.2, 0, Math.PI * 2);
+      g.fill();
+    });
+
+    const sparkleSprite = makeOffscreen(32, (g, s) => {
+      const c = s / 2;
+      const grad = g.createRadialGradient(c, c, 0.5, c, c, c);
+      grad.addColorStop(0, 'rgba(255, 252, 224, 1)');
+      grad.addColorStop(0.45, 'rgba(252, 228, 138, 0.75)');
+      grad.addColorStop(1, 'rgba(212, 175, 55, 0)');
+      g.fillStyle = grad;
+      g.beginPath();
+      g.arc(c, c, c, 0, Math.PI * 2);
+      g.fill();
+
+      g.fillStyle = '#FFF9DB';
+      const r = s * 0.36;
+      g.beginPath();
+      g.moveTo(c, c - r);
+      g.quadraticCurveTo(c, c, c + r, c);
+      g.quadraticCurveTo(c, c, c, c + r);
+      g.quadraticCurveTo(c, c, c - r, c);
+      g.quadraticCurveTo(c, c, c, c - r);
+      g.fill();
+    });
+
+    const leafPalettes = [
+      { body: '#D97706', edge: '#92400E' },
+      { body: '#EAB308', edge: '#A16207' },
+      { body: '#DC2626', edge: '#991B1B' },
+      { body: '#C2410C', edge: '#7C2D12' },
+    ];
+    const leafSprites = leafPalettes.map((pal) =>
+      makeOffscreen(44, (g, s) => {
+        g.translate(s / 2, s / 2);
+        const r = s * 0.34;
+        g.fillStyle = pal.body;
+        g.strokeStyle = pal.edge;
+        g.lineWidth = 1.1;
+        g.beginPath();
+        g.moveTo(0, -r);
+        g.bezierCurveTo(r * 0.9, -r * 0.45, r * 0.85, r * 0.5, 0, r);
+        g.bezierCurveTo(-r * 0.85, r * 0.5, -r * 0.9, -r * 0.45, 0, -r);
+        g.fill();
+        g.stroke();
+
+        g.beginPath();
+        g.moveTo(0, -r * 0.75);
+        g.lineTo(0, r * 1.18);
+        g.stroke();
+      })
+    );
+
+    const petalColors = ['#FBCFE8', '#FDE68A', '#FECDD3', '#FFFBEB'];
+    const petalSprites = petalColors.map((col) =>
+      makeOffscreen(32, (g, s) => {
+        g.translate(s / 2, s / 2);
+        const r = s * 0.32;
+        g.fillStyle = col;
+        g.beginPath();
+        g.moveTo(0, -r);
+        g.bezierCurveTo(r * 0.85, -r * 0.35, r * 0.75, r * 0.55, 0, r);
+        g.bezierCurveTo(-r * 0.75, r * 0.55, -r * 0.85, -r * 0.35, 0, -r);
+        g.fill();
+      })
+    );
+
+    const butterflyColors = [
+      { main: '#F59E0B', sub: '#FDE68A', trim: '#78350F' },
+      { main: '#38BDF8', sub: '#BAE6FD', trim: '#075985' },
+      { main: '#F472B6', sub: '#FBCFE8', trim: '#831843' },
+      { main: '#A78BFA', sub: '#DDD6FE', trim: '#4C1D95' },
+      { main: '#FB7185', sub: '#FFE4E6', trim: '#881337' },
+    ];
+
+    const sparkles = [];
+    let lastSparkleAt = 0;
+
+    function addSparkle(x, y, count = 2) {
+      if (sparkles.length > 90) sparkles.splice(0, sparkles.length - 90);
+      for (let i = 0; i < count; i++) {
+        sparkles.push({
+          x: x + (Math.random() - 0.5) * 10,
+          y: y + (Math.random() - 0.5) * 10,
+          vx: (Math.random() - 0.5) * 28,
+          vy: Math.random() * 24 + 8,
+          size: Math.random() * 10 + 9,
+          alpha: 1,
+          life: 1,
+          decay: Math.random() * 1.4 + 1.3,
+        });
+      }
+    }
+
+    window.addEventListener('pointermove', (e) => {
+      if (e.pointerType !== 'mouse') return;
+      const now = performance.now();
+      if (now - lastSparkleAt > 24) {
+        addSparkle(e.clientX, e.clientY, 2);
+        lastSparkleAt = now;
+      }
+    }, { passive: true });
+
+    let detectedMode = getSeasonByMonth();
+    let currentMode = detectedMode;
+    let items = [];
+    let ripples = [];
+
+    function getSeasonByMonth() {
+      const m = new Date().getMonth() + 1;
+      if (m === 12 || m === 1 || m === 2) return 'winter';
+      if (m >= 3 && m <= 5) return 'spring';
+      if (m >= 6 && m <= 8) return 'summer';
+      return 'autumn';
+    }
+
+    async function loadBakuWeather() {
+      const iconEl = document.getElementById('weather-icon');
+      const textEl = document.getElementById('weather-text');
+      detectedMode = getSeasonByMonth();
+
+      try {
+        const resp = await fetch(
+          'https://api.open-meteo.com/v1/forecast?latitude=40.4093&longitude=49.8671&current_weather=true'
+        );
+        if (!resp.ok) throw new Error('Weather fetch failed');
+        const data = await resp.json();
+        const cw = data.current_weather;
+        const temp = Math.round(cw.temperature);
+        const code = cw.weathercode;
+
+        let status = 'Aydın';
+        let icon = '☀️';
+        let mode = getSeasonByMonth();
+
+        if ([71, 73, 75, 77, 85, 86].includes(code)) {
+          status = 'Qarlı';
+          icon = '❄️';
+          mode = 'winter';
+        } else if ([51, 53, 55, 56, 57, 61, 63, 65, 66, 67, 80, 81, 82, 95, 96, 99].includes(code)) {
+          status = 'Yağışlı';
+          icon = '🌧️';
+          mode = 'rain';
+        } else if ([1, 2, 3, 45, 48].includes(code)) {
+          status = 'Buludlu';
+          icon = '⛅';
+          if (temp <= 3) mode = 'winter';
+          else if (temp >= 23) mode = 'summer';
+        } else {
+          status = 'Günəşli';
+          icon = '☀️';
+          if (temp <= 2) mode = 'winter';
+          else if (temp >= 22) mode = 'summer';
+          else if (temp >= 14) mode = 'spring';
+        }
+
+        detectedMode = mode;
+        iconEl.textContent = icon;
+        textEl.textContent = `Bakı • ${temp}°C • ${status}`;
+      } catch (_) {
+        const fallbackLabel = {
+          spring: 'Yaz',
+          summer: 'Yay',
+          autumn: 'Payız',
+          winter: 'Qış',
+          rain: 'Yağış',
+        };
+        textEl.textContent = `Bakı • ${fallbackLabel[detectedMode]} Rejimi`;
+      }
+
+      applyMode(detectedMode);
+    }
+
+    function createItemsForMode(mode) {
+      items = [];
+      ripples = [];
+      const mobile = viewW < 768;
+
+      if (mode === 'winter') {
+        const count = mobile ? 26 : 46;
+        for (let i = 0; i < count; i++) {
+          items.push({
+            type: 'snow',
+            x: Math.random() * viewW,
+            y: Math.random() * viewH,
+            size: Math.random() * 18 + 16,
+            vy: Math.random() * 28 + 18,
+            swayAmp: Math.random() * 18 + 8,
+            swayFreq: Math.random() * 1.4 + 0.8,
+            phase: Math.random() * Math.PI * 2,
+            angle: Math.random() * Math.PI * 2,
+            rotSpeed: (Math.random() - 0.5) * 0.7,
+            alpha: Math.random() * 0.45 + 0.45,
+          });
+        }
+      } else if (mode === 'rain') {
+        const dropCount = mobile ? 42 : 76;
+        for (let i = 0; i < dropCount; i++) {
+          const depth = Math.random();
+          items.push({
+            type: 'raindrop',
+            x: Math.random() * (viewW + 80),
+            y: Math.random() * viewH,
+            len: 12 + depth * 22,
+            vy: 260 + depth * 320,
+            vx: -36 - depth * 28,
+            width: 0.9 + depth * 1.1,
+            alpha: 0.16 + depth * 0.34,
+          });
+        }
+      } else if (mode === 'autumn') {
+        const count = mobile ? 18 : 30;
+        for (let i = 0; i < count; i++) {
+          items.push({
+            type: 'leaf',
+            sprite: leafSprites[i % leafSprites.length],
+            x: Math.random() * viewW,
+            y: Math.random() * viewH,
+            size: Math.random() * 14 + 18,
+            vy: Math.random() * 34 + 24,
+            swayAmp: Math.random() * 26 + 12,
+            swayFreq: Math.random() * 1.5 + 0.9,
+            phase: Math.random() * Math.PI * 2,
+            angle: Math.random() * Math.PI * 2,
+            rotSpeed: (Math.random() - 0.5) * 1.6,
+            flipPhase: Math.random() * Math.PI * 2,
+          });
+        }
+      } else if (mode === 'spring') {
+        const butterflies = mobile ? 8 : 13;
+        const petals = mobile ? 20 : 34;
+
+        for (let i = 0; i < butterflies; i++) {
+          items.push({
+            type: 'butterfly',
+            x: Math.random() * viewW,
+            y: Math.random() * viewH,
+            size: Math.random() * 7 + 11,
+            vx: (Math.random() - 0.5) * 52,
+            vy: (Math.random() - 0.5) * 34,
+            wingPhase: Math.random() * Math.PI * 2,
+            wingSpeed: Math.random() * 4 + 9,
+            palette: butterflyColors[i % butterflyColors.length],
+          });
+        }
+
+        for (let i = 0; i < petals; i++) {
+          items.push({
+            type: 'petal',
+            sprite: petalSprites[i % petalSprites.length],
+            x: Math.random() * viewW,
+            y: Math.random() * viewH,
+            size: Math.random() * 9 + 11,
+            vy: Math.random() * 28 + 18,
+            swayAmp: Math.random() * 22 + 10,
+            swayFreq: Math.random() * 1.5 + 0.8,
+            phase: Math.random() * Math.PI * 2,
+            angle: Math.random() * Math.PI * 2,
+            rotSpeed: (Math.random() - 0.5) * 1.4,
+          });
+        }
+      } else if (mode === 'summer') {
+        const butterflies = mobile ? 8 : 14;
+        const petals = mobile ? 16 : 26;
+
+        for (let i = 0; i < butterflies; i++) {
+          items.push({
+            type: 'butterfly',
+            x: Math.random() * viewW,
+            y: Math.random() * viewH,
+            size: Math.random() * 7 + 12,
+            vx: (Math.random() - 0.5) * 58,
+            vy: (Math.random() - 0.5) * 36,
+            wingPhase: Math.random() * Math.PI * 2,
+            wingSpeed: Math.random() * 4 + 9.5,
+            palette: butterflyColors[i % butterflyColors.length],
+          });
+        }
+
+        for (let i = 0; i < petals; i++) {
+          items.push({
+            type: 'petal',
+            sprite: petalSprites[i % petalSprites.length],
+            x: Math.random() * viewW,
+            y: Math.random() * viewH,
+            size: Math.random() * 8 + 11,
+            vy: Math.random() * 24 + 15,
+            swayAmp: Math.random() * 20 + 10,
+            swayFreq: Math.random() * 1.4 + 0.8,
+            phase: Math.random() * Math.PI * 2,
+            angle: Math.random() * Math.PI * 2,
+            rotSpeed: (Math.random() - 0.5) * 1.2,
+          });
+        }
+      }
+    }
+
+    function spawnRipple(x) {
+      if (ripples.length > 24) ripples.shift();
+      ripples.push({
+        x,
+        y: viewH - 6 - Math.random() * 10,
+        rx: 2,
+        ry: 0.7,
+        maxRx: 14 + Math.random() * 10,
+        alpha: 0.36,
+      });
+    }
+
+    function drawButterfly(b, dt) {
+      b.wingPhase += b.wingSpeed * dt;
+      b.x += b.vx * dt;
+      b.y += b.vy * dt;
+
+      if (Math.random() < 0.02) {
+        b.vx += (Math.random() - 0.5) * 28;
+        b.vy += (Math.random() - 0.5) * 22;
+        b.vx = Math.max(-68, Math.min(68, b.vx));
+        b.vy = Math.max(-44, Math.min(44, b.vy));
+      }
+
+      if (b.x < -30) b.x = viewW + 30;
+      if (b.x > viewW + 30) b.x = -30;
+      if (b.y < -30) b.y = viewH + 30;
+      if (b.y > viewH + 30) b.y = -30;
+
+      const flap = 0.25 + Math.abs(Math.sin(b.wingPhase)) * 0.75;
+      const tilt = Math.atan2(b.vy, b.vx) * 0.25;
+      const s = b.size;
+
+      ctx.save();
+      ctx.translate(b.x, b.y);
+      ctx.rotate(tilt);
+
+      ctx.save();
+      ctx.scale(flap, 1);
+      ctx.fillStyle = b.palette.main;
+      ctx.strokeStyle = b.palette.trim;
+      ctx.lineWidth = 0.9;
+      ctx.beginPath();
+      ctx.moveTo(0, -s * 0.15);
+      ctx.bezierCurveTo(-s * 1.2, -s * 0.95, -s * 1.35, s * 0.15, -s * 0.12, s * 0.2);
+      ctx.fill();
+      ctx.stroke();
+
+      ctx.fillStyle = b.palette.sub;
+      ctx.beginPath();
+      ctx.moveTo(-s * 0.08, s * 0.15);
+      ctx.bezierCurveTo(-s * 0.95, s * 0.25, -s * 0.8, s * 1.0, 0, s * 0.58);
+      ctx.fill();
+      ctx.stroke();
+      ctx.restore();
+
+      ctx.save();
+      ctx.scale(flap, 1);
+      ctx.fillStyle = b.palette.main;
+      ctx.strokeStyle = b.palette.trim;
+      ctx.lineWidth = 0.9;
+      ctx.beginPath();
+      ctx.moveTo(0, -s * 0.15);
+      ctx.bezierCurveTo(s * 1.2, -s * 0.95, s * 1.35, s * 0.15, s * 0.12, s * 0.2);
+      ctx.fill();
+      ctx.stroke();
+
+      ctx.fillStyle = b.palette.sub;
+      ctx.beginPath();
+      ctx.moveTo(s * 0.08, s * 0.15);
+      ctx.bezierCurveTo(s * 0.95, s * 0.25, s * 0.8, s * 1.0, 0, s * 0.58);
+      ctx.fill();
+      ctx.stroke();
+      ctx.restore();
+
+      ctx.fillStyle = '#1C1917';
+      ctx.beginPath();
+      ctx.ellipse(0, s * 0.12, s * 0.09, s * 0.48, 0, 0, Math.PI * 2);
+      ctx.fill();
+
+      ctx.restore();
+    }
+
+    function applyMode(mode) {
+      currentMode = mode;
+      summerSunbeams.style.opacity = mode === 'summer' ? '1' : '0';
+      rainMist.style.opacity = mode === 'rain' ? '1' : '0';
+      createItemsForMode(mode);
+    }
+
+    const buttons = document.querySelectorAll('.mode-btn');
+    buttons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        buttons.forEach((b) => {
+          b.className = 'mode-btn px-3 py-1 rounded-full text-[11px] font-medium text-amber-100/85 hover:text-white transition-colors whitespace-nowrap';
+        });
+        btn.className = 'mode-btn px-3 py-1 rounded-full text-[11px] font-semibold transition-colors bg-gradient-to-r from-amber-200 via-amber-400 to-amber-500 text-slate-950 whitespace-nowrap';
+
+        const mode = btn.getAttribute('data-mode');
+        applyMode(mode === 'auto' ? detectedMode : mode);
+      });
+    });
+
+    let prevTime = performance.now();
+
+    function tick(now) {
+      const dt = Math.min((now - prevTime) / 1000, 0.05);
+      prevTime = now;
+
+      ctx.clearRect(0, 0, viewW, viewH);
+
+      for (let i = 0; i < items.length; i++) {
+        const it = items[i];
+
+        if (it.type === 'snow') {
+          it.phase += it.swayFreq * dt;
+          it.angle += it.rotSpeed * dt;
+          it.y += it.vy * dt;
+          const x = it.x + Math.sin(it.phase) * it.swayAmp;
+
+          if (it.y > viewH + 24) {
+            it.y = -24;
+            it.x = Math.random() * viewW;
+          }
+
+          ctx.save();
+          ctx.globalAlpha = it.alpha;
+          ctx.translate(x, it.y);
+          ctx.rotate(it.angle);
+          ctx.drawImage(snowflakeSprite, -it.size * 0.5, -it.size * 0.5, it.size, it.size);
+          ctx.restore();
+        } else if (it.type === 'raindrop') {
+          it.y += it.vy * dt;
+          it.x += it.vx * dt;
+
+          const angle = Math.atan2(it.vy, it.vx);
+          const dx = Math.cos(angle) * it.len;
+          const dy = Math.sin(angle) * it.len;
+
+          ctx.beginPath();
+          ctx.moveTo(it.x, it.y);
+          ctx.lineTo(it.x + dx, it.y + dy);
+          ctx.strokeStyle = `rgba(219, 234, 254, ${it.alpha})`;
+          ctx.lineWidth = it.width;
+          ctx.lineCap = 'round';
+          ctx.stroke();
+
+          if (it.y > viewH - 8) {
+            if (Math.random() < 0.35) spawnRipple(it.x);
+            it.y = -it.len - Math.random() * 40;
+            it.x = Math.random() * (viewW + 100);
+          }
+        } else if (it.type === 'leaf') {
+          it.phase += it.swayFreq * dt;
+          it.angle += it.rotSpeed * dt;
+          it.flipPhase += 2.1 * dt;
+          it.y += it.vy * dt;
+          const x = it.x + Math.sin(it.phase) * it.swayAmp;
+          const scaleX = 0.55 + Math.abs(Math.cos(it.flipPhase)) * 0.45;
+
+          if (it.y > viewH + 24) {
+            it.y = -24;
+            it.x = Math.random() * viewW;
+          }
+
+          ctx.save();
+          ctx.translate(x, it.y);
+          ctx.rotate(it.angle);
+          ctx.scale(scaleX, 1);
+          ctx.drawImage(it.sprite, -it.size * 0.5, -it.size * 0.5, it.size, it.size);
+          ctx.restore();
+        } else if (it.type === 'petal') {
+          it.phase += it.swayFreq * dt;
+          it.angle += it.rotSpeed * dt;
+          it.y += it.vy * dt;
+          const x = it.x + Math.sin(it.phase) * it.swayAmp;
+
+          if (it.y > viewH + 20) {
+            it.y = -20;
+            it.x = Math.random() * viewW;
+          }
+
+          ctx.save();
+          ctx.translate(x, it.y);
+          ctx.rotate(it.angle);
+          ctx.drawImage(it.sprite, -it.size * 0.5, -it.size * 0.5, it.size, it.size);
+          ctx.restore();
+        } else if (it.type === 'butterfly') {
+          drawButterfly(it, dt);
+        }
+      }
+
+      // İncə səth yağış sıçrayışları (yumru qabarcıq deyil, yastı ellips dalğalar)
+      for (let i = ripples.length - 1; i >= 0; i--) {
+        const rp = ripples[i];
+        rp.rx += 34 * dt;
+        rp.ry = rp.rx * 0.24;
+        rp.alpha -= 0.9 * dt;
+
+        if (rp.alpha <= 0 || rp.rx >= rp.maxRx) {
+          ripples.splice(i, 1);
+          continue;
+        }
+
+        ctx.beginPath();
+        ctx.ellipse(rp.x, rp.y, rp.rx, rp.ry, 0, 0, Math.PI * 2);
+        ctx.strokeStyle = `rgba(224, 242, 254, ${rp.alpha})`;
+        ctx.lineWidth = 0.8;
+        ctx.stroke();
+      }
+
+      // Golden stardust sparkles
+      for (let i = sparkles.length - 1; i >= 0; i--) {
+        const sp = sparkles[i];
+        sp.x += sp.vx * dt;
+        sp.y += sp.vy * dt;
+        sp.life -= sp.decay * dt;
+
+        if (sp.life <= 0) {
+          sparkles.splice(i, 1);
+          continue;
+        }
+
+        const r = sp.size * sp.life;
+        ctx.save();
+        ctx.globalAlpha = sp.life;
+        ctx.drawImage(sparkleSprite, sp.x - r * 0.5, sp.y - r * 0.5, r, r);
+        ctx.restore();
+      }
+
+      requestAnimationFrame(tick);
+    }
+
+    window.addEventListener('load', () => {
+      loadBakuWeather();
+      requestAnimationFrame(tick);
+    });
+  </script>
+</body>
+</html>
